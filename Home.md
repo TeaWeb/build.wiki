@@ -1,1 +1,1 @@
-[请点这里查看文档首页 &raquo;](https://github.com/TeaWeb/build/blob/master/docs/Index.md)
+[请点这里查看文档首页 http://plus.meloy.cn/doc &raquo;](http://plus.meloy.cn/doc)
